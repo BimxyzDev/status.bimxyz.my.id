@@ -163,5 +163,11 @@
     "title": "Gangguan server node basic",
     "status": "critical",
     "text": "Saat ini server node basic sedang mengalami gangguan, tim kami masih berkoordinasi dengan pihak pemgelola data center untuk melakukan perbaikan"
+  },
+  {
+    "date": "2026-11-29T09:49:08.946Z",
+    "title": "Upsate layanan node basic",
+    "status": "operational",
+    "text": "Saat ini node basic sudah berjalan nomal"
   }
 ]
