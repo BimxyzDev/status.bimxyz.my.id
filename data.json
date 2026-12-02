@@ -169,11 +169,5 @@
     "title": "Upsate layanan node basic",
     "status": "operational",
     "text": "Saat ini node basic sudah berjalan nomal"
-  },
-  {
-    "date": "2026-12-02T06:23:46.344Z",
-    "title": "Gangguan server node vip",
-    "status": "maintenance",
-    "text": "Saat ini server node vip mengalami gangguan dari pihak penyedia layanan, penyebab pastinya belum diketahui, saat ini tim masih menunggu info dari pihak penyedia layanan."
   }
 ]
