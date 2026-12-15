@@ -175,5 +175,11 @@
   "title": "Gangguan server utama",
   "status": "critical",
   "text": "Saat ini server utama sedang mengalami gangguan. Portal dan jaringan dari provider Biznet Gio tidak dapat diakses sehingga semua layanan yang berjalan di node utama ikut terdampak. Penyebab pastinya belum diketahui dan tim kami masih berkoordinasi dengan pihak provider. Mohon maaf atas ketidaknyamanannya."
+  },
+  {
+  "date": "2026-12-15T03:45:00.000Z",
+  "title": "Update gangguan server utama",
+  "status": "critical",
+  "text": "Saat ini server utama masih dalam proses pemulihan. Pihak provider Biznet Gio mengonfirmasi bahwa gangguan ini disebabkan oleh serangan ransomware pada beberapa layanan dan tim masih berupaya melakukan recovery. Pemulihan dilakukan secara bertahap dan belum ada estimasi waktu pasti, serta kemungkinan data tidak bisa pulih 100%. Agar tidak ketinggalan info terbaru, semua update selanjutnya akan disiarkan melalui WhatsApp Channel kami di https://whatsapp.com/channel/0029VbB7FQv8PgsIvPPuJs2p/2227. Mohon maaf atas ketidaknyamanannya."
   }
 ]
