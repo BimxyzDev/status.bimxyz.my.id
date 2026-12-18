@@ -187,5 +187,11 @@
     "title": "Update gangguan 14 desember 2026",
     "status": "operational",
     "text": "Saat ini seluruh server sudah beroperasi dengan normal. Namun beberapa layanan kemungkinan masih mengalami delay pada jaringan akibat proses pemulihan pasca insiden. Tim kami masih terus memantau dan melakukan optimalisasi agar layanan kembali stabil sepenuhnya. Mohon maaf atas ketidaknyamanannya."
+  },
+  {
+    "date": "2026-12-18T13:19:30.714Z",
+    "title": "Masalah konektifitas jaringan node basic",
+    "status": "critical",
+    "text": "Mohon maaf atas ketidaknyamanannya, saat ini layanan Node Basic sedang mengalami gangguan pada salah satu jalur konektivitas jaringan yang berdampak pada stabilitas layanan, tim teknis kami sedang melakukan proses penyambungan ulang dan pemulihan infrastruktur jaringan agar layanan dapat kembali beroperasi secara optimal, mohon kesediaannya untuk menunggu hingga proses pemulihan selesai, terima kasih atas kesabaran dan pengertiannya — Network Operations Center (NOC) Technical Support Team."
   }
 ]
