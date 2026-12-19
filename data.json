@@ -193,5 +193,11 @@
     "title": "Masalah konektifitas jaringan node basic",
     "status": "critical",
     "text": "Mohon maaf atas ketidaknyamanannya, saat ini layanan Node Basic sedang mengalami gangguan pada salah satu jalur konektivitas jaringan yang berdampak pada stabilitas layanan, tim teknis kami sedang melakukan proses penyambungan ulang dan pemulihan infrastruktur jaringan agar layanan dapat kembali beroperasi secara optimal, mohon kesediaannya untuk menunggu hingga proses pemulihan selesai, terima kasih atas kesabaran dan pengertiannya — Network Operations Center (NOC) Technical Support Team."
+  },
+  {
+    "date": "2026-12-19T00:55:18.185Z",
+    "title": "Update layanan node basic",
+    "status": "operational",
+    "text": "Kami informasikan bahwa saat ini layanan Node basic telah berhasil dipulihkan dan kembali beroperasi secara normal setelah proses perbaikan pada jalur konektivitas jaringan selesai dilakukan oleh tim teknis kami, seluruh layanan yang sebelumnya terdampak kini sudah dapat digunakan kembali secara optimal, kami mohon maaf atas ketidaknyamanan yang terjadi selama gangguan berlangsung, dan terima kasih atas kesabaran serta pengertiannya — Network Operations Center (NOC) Technical Support Team."
   }
 ]
